@@ -14,7 +14,7 @@ BOT_TOKEN = os.environ.get("BOT_TOKEN")
 PIXEL_ID = "4710337062579164" 
 CAPI_TOKEN = "EAAZAidD25ajgBTNxa9oZCmPmLEIo1ZC13vwH3gCHzyFXQaErgpHaHznUro82HOLsicoOnL03SH347oEZBZAaQ9RzZAaUeb1xWroWLGkiG3xawJVmOuZCrpBa7bHiIE6ANj5lojbBoniG2usJSUUYv6qVPffTZBweZBLyNbXT8Bp8x5dvn8IJysh9NjlwB4X9wRZCjL8wZDZD"
 CHANNEL_ID = -1004451542132
-CHANNEL_LINK = "https://t.me/+riUY9R1NEAUxMzUy"
+CHANNEL_LINK = "https://letsmon.xyz/0h0cniheo0zf"
 MANAGER_LINK = "https://t.me/Manager_Exnode"
 
 logging.basicConfig(level=logging.INFO)
